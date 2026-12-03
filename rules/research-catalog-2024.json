@@ -1,0 +1,441 @@
+{
+  "schemaVersion": 1,
+  "ruleset": 2024,
+  "status": "research backlog; not playable rules",
+  "sources": [
+    {
+      "id": "srd-5.2.1",
+      "url": "https://www.dndbeyond.com/srd",
+      "license": "CC BY 4.0",
+      "verification": "pending direct source review"
+    }
+  ],
+  "classes": [
+    {
+      "name": "Barbarian",
+      "subclasses": [
+        {
+          "name": "Berserker",
+          "sourceCategory": "SRD candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Wild Heart",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "World Tree",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Zealot",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        }
+      ]
+    },
+    {
+      "name": "Bard",
+      "subclasses": [
+        {
+          "name": "Lore",
+          "sourceCategory": "SRD candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Dance",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Glamour",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Valor",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        }
+      ]
+    },
+    {
+      "name": "Cleric",
+      "subclasses": [
+        {
+          "name": "Life",
+          "sourceCategory": "SRD candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Light",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Trickery",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "War",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        }
+      ]
+    },
+    {
+      "name": "Druid",
+      "subclasses": [
+        {
+          "name": "Land",
+          "sourceCategory": "SRD candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Moon",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Sea",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Stars",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        }
+      ]
+    },
+    {
+      "name": "Fighter",
+      "subclasses": [
+        {
+          "name": "Champion",
+          "sourceCategory": "SRD candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Battle Master",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Eldritch Knight",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Psi Warrior",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        }
+      ]
+    },
+    {
+      "name": "Monk",
+      "subclasses": [
+        {
+          "name": "Open Hand",
+          "sourceCategory": "SRD candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Mercy",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Shadow",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Elements",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        }
+      ]
+    },
+    {
+      "name": "Paladin",
+      "subclasses": [
+        {
+          "name": "Devotion",
+          "sourceCategory": "SRD candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Ancients",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Glory",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Vengeance",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        }
+      ]
+    },
+    {
+      "name": "Ranger",
+      "subclasses": [
+        {
+          "name": "Hunter",
+          "sourceCategory": "SRD candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Beast Master",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Fey Wanderer",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Gloom Stalker",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        }
+      ]
+    },
+    {
+      "name": "Rogue",
+      "subclasses": [
+        {
+          "name": "Thief",
+          "sourceCategory": "SRD candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Arcane Trickster",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Assassin",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Soulknife",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        }
+      ]
+    },
+    {
+      "name": "Sorcerer",
+      "subclasses": [
+        {
+          "name": "Draconic",
+          "sourceCategory": "SRD candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Aberrant",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Clockwork",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Wild Magic",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        }
+      ]
+    },
+    {
+      "name": "Warlock",
+      "subclasses": [
+        {
+          "name": "Fiend",
+          "sourceCategory": "SRD candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Archfey",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Celestial",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Great Old One",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        }
+      ]
+    },
+    {
+      "name": "Wizard",
+      "subclasses": [
+        {
+          "name": "Evoker",
+          "sourceCategory": "SRD candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Abjurer",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Diviner",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        },
+        {
+          "name": "Illusionist",
+          "sourceCategory": "PHB candidate",
+          "verification": "pending",
+          "enabled": false,
+          "features": []
+        }
+      ]
+    }
+  ],
+  "requirements": {
+    "separate2014Rules": true,
+    "originalExplanations": true,
+    "featureFields": [
+      "unlockLevel",
+      "activation",
+      "cost",
+      "uses",
+      "recovery",
+      "target",
+      "range",
+      "duration",
+      "formula",
+      "scaling",
+      "prerequisites",
+      "interactions",
+      "sourceLocator",
+      "verification"
+    ],
+    "tests": [
+      "level progression",
+      "proficiency overlap",
+      "ability assignment",
+      "action economy",
+      "resource recovery",
+      "companion scaling",
+      "edition isolation"
+    ],
+    "policy": "Do not enable unverified entries. Preserve existing characters and UI. Independently implement mechanics; review rights before distributing non-SRD material."
+  }
+}
